@@ -10,14 +10,12 @@
   // Light by default; the button's choice is remembered
   try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light' } catch { document.documentElement.dataset.theme = 'light' }
 </script>
-<!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VL12GQY0EE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-VL12GQY0EE');
+  window.dataLayer = window.dataLayer || []
+  function gtag() { dataLayer.push(arguments) }
+  gtag('js', new Date())
+  gtag('config', 'G-VL12GQY0EE')
 </script>
 </head>
 <body>
@@ -76,10 +74,10 @@
     <div class="now"><p>I'm currently applying this research to three main areas:</p><button type="button" id="motion">Pause animations</button></div>
     <div class="areas">
       <article>
-        <canvas data-area="human" width="360" height="366" role="img" aria-label="Rendered 3D body motions: the upper body of one motion is combined with the legs of another"></canvas>
+        <canvas data-area="human" width="360" height="366" role="img" aria-label="Animated 3D figure walking. Its arm motion changes from walking to waving while the legs keep walking"></canvas>
         <h3>3D human motion</h3>
         <p>Modelling human-body motion through its underlying variables, such as the rotation and velocity of each body part, to analyse, generate and transfer complex actions, from locomotion to arm movements, in a structured and interpretable way.</p>
-        <p class="src">Rendered 3D body motions, with parts swapped between two of them.</p>
+        <p class="src">A drawn figure to show the idea.</p>
       </article>
       <article>
         <canvas data-area="agent" width="360" height="366" role="img" aria-label="Robosuite simulation of a Panda arm stacking two cubes. When the target cube moves the planned path changes; when only the colour changes it stays the same"></canvas>
